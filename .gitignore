@@ -1,0 +1,4 @@
+go-logview
+*.exe
+*.log
+.DS_Store
